@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ми вивчаємо роботу з таблицями</title>
+    <style>
+        body {
+            background-color: #f5f6fa; 
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        h2 {
+            text-align: center;
+            color: #000000;
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #000000;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #c0392b; 
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .color-row { 
+            width: 50px; 
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Ми вивчаємо роботу з таблицями (HTML Colors)</h2>
+
+    <table>
+        <tr>
+            <th>Колір</th>
+            <th>Назва коліру</th>
+            <th>HEX</th>
+            <th>RGB</th>
+        </tr>
+        <tr>
+            <td style="background-color: purple;" class="color-row"></td>
+            <td>Purple</td>
+            <td>#800080</td>
+            <td>rgb(128,0,128)</td>
+        </tr>
+        <tr>
+            <td style="background-color: orange;" class="color-row"></td>
+            <td>Orange</td>
+            <td>#FFA500</td>
+            <td>rgb(255,165,0)</td>
+        </tr>
+        <tr>
+            <td style="background-color: cyan;" class="color-row"></td>
+            <td>Cyan</td>
+            <td>#00FFFF</td>
+            <td>rgb(0,255,255)</td>
+        </tr>
+        <tr>
+            <td style="background-color: magenta;" class="color-row"></td>
+            <td>Magenta</td>
+            <td>#FF00FF</td>
+            <td>rgb(255,0,255)</td>
+        </tr>
+        <tr>
+            <td style="background-color: gold;" class="color-row"></td>
+            <td>Gold</td>
+            <td>#FFD700</td>
+            <td>rgb(255,215,0)</td>
+        </tr>
+    </table>
+
+</body>
+</html>

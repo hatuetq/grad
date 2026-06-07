@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ми вивчаємо кнопки для посилань</title>
+    <style>
+        body {
+            background-color: #f2558d; 
+            font-family: Arial, sans-serif;
+            padding: 50px;
+            text-align: center;
+        }
+        h2 {
+            color: #ffffff;
+            margin-bottom: 40px;
+        }
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #ffffff;
+            border-radius: 5px;
+        }
+        .btn-black { background-color: #34495e; border-radius: 20px; }
+        .btn-blue { background-color: #2ecc71; } 
+        .btn-cyan { background-color: #f1c40f; color: #000000; }
+        .btn-outline { 
+            background-color: transparent; 
+            border: 2px solid #e74c3c; 
+            color: #e74c3c; 
+            border-radius: 15px;
+        }
+        .btn-gradient {
+            background: linear-gradient(45deg, #1abc9c, #3498db); 
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Ми робимо кнопки для посилань</h2>
+
+    <div class="btn-container">
+        <a href="#" class="btn btn-black">Вхід</a>
+        <a href="#" class="btn btn-red">Вихід</a>
+        <a href="#" class="btn btn-blue">Button 01</a>
+        <a href="#" class="btn btn-cyan">Сайт 1</a>
+        <a href="#" class="btn btn-outline">Нове посилання</a>
+        <a href="#" class="btn btn-gradient">Натисни мене</a>
+    </div>
+
+</body>
+</html>
